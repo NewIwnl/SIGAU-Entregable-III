@@ -1,0 +1,205 @@
+<mxfile host="Electron">
+  <diagram name="cdu_sigau" id="cdu_sigau">
+    <mxGraphModel dx="1532" dy="916" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFE8F7;strokeColor=#1F4E79;verticalAlign=top;fontStyle=3;fontSize=14;container=1;collapsible=0;fontFamily=Times New Roman;" value="Sistema De Gestión Académica Administrativa" vertex="1">
+          <mxGeometry height="870" width="980" x="72" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="iniciar" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Iniciar Sesión" vertex="1">
+          <mxGeometry height="53" width="134" x="42" y="48.5" as="geometry" />
+        </mxCell>
+        <mxCell id="perfil" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Gestionar Perfil" vertex="1">
+          <mxGeometry height="54" width="142" x="41" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="actdatos" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Actualizar Datos" vertex="1">
+          <mxGeometry height="48" width="106" x="250" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="tramites" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Trámites" vertex="1">
+          <mxGeometry height="48" width="128" x="48" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="notas" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Notas" vertex="1">
+          <mxGeometry height="48" width="114" x="62" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="profes" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Profesores" vertex="1">
+          <mxGeometry height="46" width="128" x="48" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="avance" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Avance Académico" vertex="1">
+          <mxGeometry height="48" width="124" x="50" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="matricular" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Matricular Materias" vertex="1">
+          <mxGeometry height="62" width="140" x="38" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="selasig" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Seleccionar Asignatura" vertex="1">
+          <mxGeometry height="40" width="130" x="216" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="valpre" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Validar Prerrequisitos" vertex="1">
+          <mxGeometry height="40" width="120" x="224" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="valcup" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Validar Cupos" vertex="1">
+          <mxGeometry height="40" width="88" x="243" y="509" as="geometry" />
+        </mxCell>
+        <mxCell id="regmat" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Registrar Matrícula" vertex="1">
+          <mxGeometry height="48" width="110" x="388" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="notrech" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Notificar Rechazo" vertex="1">
+          <mxGeometry height="40" width="106" x="234" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="genhor" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Generar Horario" vertex="1">
+          <mxGeometry height="34" width="92" x="398" y="609" as="geometry" />
+        </mxCell>
+        <mxCell id="moros" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Morosidad" vertex="1">
+          <mxGeometry height="56" width="134" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="recibos" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Recibos" vertex="1">
+          <mxGeometry height="56" width="134" x="38" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="descarga" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Descargar Comprobante" vertex="1">
+          <mxGeometry height="52" width="138" x="28" y="697" as="geometry" />
+        </mxCell>
+        <mxCell id="genrep" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Generar Reporte" vertex="1">
+          <mxGeometry height="52" width="130" x="230" y="686" as="geometry" />
+        </mxCell>
+        <mxCell id="cerrar" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3DDF2;strokeColor=#2A5C8A;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Cerrar Sesión" vertex="1">
+          <mxGeometry height="46" width="120" x="48" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="t_nocumple" parent="sys" style="text;html=1;fontSize=9;fontStyle=2;align=center;fontFamily=Times New Roman;" value="+No cumple" vertex="1">
+          <mxGeometry height="16" width="60" x="233" y="577" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_adm" parent="sys" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=2;fontSize=9;container=1;collapsible=0;fillColor=#D5F5D5;strokeColor=#3C9E3C;fontFamily=Times New Roman;" value="Administrador" vertex="1">
+          <mxGeometry height="207" width="240" x="729" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="gestest" parent="pkg_adm" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E5FBD5;strokeColor=#3C9E3C;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Gestionar Estudiantes" vertex="1">
+          <mxGeometry height="38" width="128" x="57" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="gestdoc" parent="pkg_adm" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E5FBD5;strokeColor=#3C9E3C;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Gestionar Docentes" vertex="1">
+          <mxGeometry height="38" width="128" x="59" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="gestper" parent="pkg_adm" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E5FBD5;strokeColor=#3C9E3C;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Gestionar Períodos Académicos" vertex="1">
+          <mxGeometry height="34" width="152" x="47" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="genreps" parent="pkg_adm" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E5FBD5;strokeColor=#3C9E3C;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Generar Reportes" vertex="1">
+          <mxGeometry height="34" width="120" x="63" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_fin" parent="sys" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=2;fontSize=9;container=1;collapsible=0;fillColor=#F2F2D0;strokeColor=#8A9A4A;fontFamily=Times New Roman;" value="Finanzas" vertex="1">
+          <mxGeometry height="187" width="240" x="729" y="331" as="geometry" />
+        </mxCell>
+        <mxCell id="valtrx" parent="pkg_fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFD9;strokeColor=#A0A050;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Validar Transacción" vertex="1">
+          <mxGeometry height="40" width="110" x="66" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="genord" parent="pkg_fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFD9;strokeColor=#A0A050;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Generar Orden de Cobro" vertex="1">
+          <mxGeometry height="42" width="148" x="47" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="regpago" parent="pkg_fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFD9;strokeColor=#A0A050;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Registrar Pago" vertex="1">
+          <mxGeometry height="42" width="112" x="65" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_doc" parent="sys" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=2;fontSize=9;container=1;collapsible=0;fillColor=#E8BFC6;strokeColor=#A04050;fontFamily=Times New Roman;" value="Docente" vertex="1">
+          <mxGeometry height="187" width="240" x="729" y="619" as="geometry" />
+        </mxCell>
+        <mxCell id="consest" parent="pkg_doc" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF9F9F;strokeColor=#A04050;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Estudiantes Matriculados" vertex="1">
+          <mxGeometry height="66" width="196" x="23" y="41" as="geometry" />
+        </mxCell>
+        <mxCell id="conshor" parent="pkg_doc" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FF9F9F;strokeColor=#A04050;fontStyle=3;fontSize=10;fontFamily=Times New Roman;" value="Consultar Horario" vertex="1">
+          <mxGeometry height="44" width="156" x="43" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="a_est" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#B3DDF2;strokeColor=#4A4AC8;fontSize=10;fontStyle=1;fontFamily=Times New Roman;" value="Estudiante" vertex="1">
+          <mxGeometry height="96" width="44" x="8" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="a_adm" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#D5FFD5;strokeColor=#7DBB7D;fontSize=10;fontStyle=1;fontFamily=Times New Roman;" value="Administrador Académico" vertex="1">
+          <mxGeometry height="135" width="90" x="1065" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="a_fin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFD5;strokeColor=#A0A860;fontSize=10;fontStyle=1;fontFamily=Times New Roman;" value="Departamento Financiero" vertex="1">
+          <mxGeometry height="120" width="90" x="1070" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="a_doc" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FF9F9F;strokeColor=#AA6666;fontSize=10;fontStyle=1;fontFamily=Times New Roman;" value="Docente" vertex="1">
+          <mxGeometry height="125" width="80" x="1078" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="ed1" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="iniciar" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed2" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="perfil" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed3" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="tramites" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed4" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="notas" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed5" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="profes" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed6" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="avance" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed7" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="matricular" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed8" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="moros" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed9" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="recibos" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed10" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="descarga" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed11" edge="1" parent="1" source="a_est" style="endArrow=none;html=1;strokeColor=#4A4AC8;strokeWidth=1;fontFamily=Times New Roman;" target="cerrar" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed12" edge="1" parent="1" source="a_adm" style="endArrow=none;html=1;strokeColor=#7DBB7D;strokeWidth=1;fontFamily=Times New Roman;" target="gestest" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed13" edge="1" parent="1" source="a_adm" style="endArrow=none;html=1;strokeColor=#7DBB7D;strokeWidth=1;fontFamily=Times New Roman;" target="gestdoc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed14" edge="1" parent="1" source="a_adm" style="endArrow=none;html=1;strokeColor=#7DBB7D;strokeWidth=1;fontFamily=Times New Roman;" target="gestper" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed15" edge="1" parent="1" source="a_adm" style="endArrow=none;html=1;strokeColor=#7DBB7D;strokeWidth=1;fontFamily=Times New Roman;" target="genreps" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed16" edge="1" parent="1" source="a_fin" style="endArrow=none;html=1;strokeColor=#A0A860;strokeWidth=1;fontFamily=Times New Roman;" target="valtrx" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed17" edge="1" parent="1" source="a_fin" style="endArrow=none;html=1;strokeColor=#A0A860;strokeWidth=1;fontFamily=Times New Roman;" target="genord" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed18" edge="1" parent="1" source="a_fin" style="endArrow=none;html=1;strokeColor=#A0A860;strokeWidth=1;fontFamily=Times New Roman;" target="regpago" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed19" edge="1" parent="1" source="a_doc" style="endArrow=none;html=1;strokeColor=#AA6666;strokeWidth=1;fontFamily=Times New Roman;" target="consest" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed20" edge="1" parent="1" source="a_doc" style="endArrow=none;html=1;strokeColor=#AA6666;strokeWidth=1;fontFamily=Times New Roman;" target="conshor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed21" edge="1" parent="1" source="perfil" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="actdatos" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed22" edge="1" parent="1" source="matricular" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="selasig" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed23" edge="1" parent="1" source="matricular" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="valpre" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed24" edge="1" parent="1" source="matricular" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="valcup" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed25" edge="1" parent="1" source="valcup" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="regmat" value="+Si cumple">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed26" edge="1" parent="1" source="valcup" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="notrech" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed27" edge="1" parent="1" source="regmat" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="genhor" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed28" edge="1" parent="1" source="genrep" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#2040D0;strokeWidth=1;fontSize=9;fontStyle=2;labelBackgroundColor=none;fontFamily=Times New Roman;" target="descarga" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

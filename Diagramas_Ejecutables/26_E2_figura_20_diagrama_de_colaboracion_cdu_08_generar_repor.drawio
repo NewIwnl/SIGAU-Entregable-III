@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="col_11" id="col_11">
+    <mxGraphModel dx="1769" dy="1058" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cal" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Calificacion" vertex="1">
+          <mxGeometry height="85" width="220" x="518" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ord" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":OrdenPago" vertex="1">
+          <mxGeometry height="85" width="215" x="103" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="ctl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":ControladorReportes" vertex="1">
+          <mxGeometry height="85" width="333" x="479" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":InterfazReportes" vertex="1">
+          <mxGeometry height="85" width="277" x="974" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="adm" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FFF2CC;strokeColor=#B8860B;strokeWidth=1.5;fontFamily=Times New Roman;" value="«actor»&lt;br&gt;Administrador" vertex="1">
+          <mxGeometry height="95" width="230" x="1429" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="mat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Matricula" vertex="1">
+          <mxGeometry height="85" width="185" x="213" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="aud" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Auditoria" vertex="1">
+          <mxGeometry height="85" width="185" x="705" y="978" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="cal" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="5: consultarRendimiento() ↑">
+          <mxGeometry relative="1" x="0.0128" y="-177" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="ord" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="6: consultarRecaudacion() ↖">
+          <mxGeometry relative="1" x="-0.8233" y="-74" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ui" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="2: generar(tipo, filtros) ←&lt;br&gt;8: mostrarVistaPrevia() →">
+          <mxGeometry relative="1" x="1" y="-51" as="geometry">
+            <mxPoint x="-23" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="ctl" style="edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="ctl" value="3: validarPermisos() ↻&lt;br&gt;7: consolidar() ↻">
+          <mxGeometry relative="1" x="0.7097" y="24" as="geometry">
+            <mxPoint y="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="857" y="552" />
+              <mxPoint x="857" y="586" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="adm" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ui" value="1: seleccionarReporte() ←&lt;br&gt;9: exportar(formato) ←">
+          <mxGeometry relative="1" x="1" y="-54" as="geometry">
+            <mxPoint x="-11" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="mat" value="4: consultarMatriculas() ↙">
+          <mxGeometry relative="1" x="0.6805" y="-121" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="aud" value="10: registrarGeneracion() ↓">
+          <mxGeometry relative="1" x="-0.3082" y="-161" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

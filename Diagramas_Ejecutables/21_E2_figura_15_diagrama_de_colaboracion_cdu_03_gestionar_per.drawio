@@ -1,0 +1,54 @@
+<mxfile host="Electron">
+  <diagram name="Colaboración - Perfil" id="colaboracion_perfil">
+    <mxGraphModel dx="1812" dy="1084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="actor" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=16;fillColor=#FFF2CC;strokeColor=#B8860B;strokeWidth=1.5;fontFamily=Times New Roman;" value="«actor»&lt;br&gt;Usuario" vertex="1">
+          <mxGeometry height="95" width="155" x="948" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":InterfazPerfil" vertex="1">
+          <mxGeometry height="85" width="228" x="668" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ctl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":ControladorPerfil" vertex="1">
+          <mxGeometry height="85" width="284" x="395" y="643" as="geometry" />
+        </mxCell>
+        <mxCell id="aud" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Auditoria" vertex="1">
+          <mxGeometry height="85" width="185" x="50" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="usu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Usuario" vertex="1">
+          <mxGeometry height="85" width="170" x="608" y="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=16;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ui" value="1: abrirPerfil() ↙&lt;br&gt;5: editarDatos() ↙">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-101" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="ui" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=16;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="2: obtenerPerfil() ↙&lt;br&gt;4: mostrarDatos() ↗&lt;br&gt;6: actualizarPerfil(datos) ↙&lt;br&gt;10: confirmarActualizacion() ↗">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-146" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=16;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="aud" value="9: registrarCambio() ←">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="ctl" style="edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=16;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;fontFamily=Times New Roman;" target="ctl" value="7: validarDatos() ↻">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" as="offset" />
+            <Array as="points">
+              <mxPoint x="724" y="668" />
+              <mxPoint x="724" y="702" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=16;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="usu" value="3: consultarDatos() ↘&lt;br&gt;8: guardarCambios() ↘">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-112" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

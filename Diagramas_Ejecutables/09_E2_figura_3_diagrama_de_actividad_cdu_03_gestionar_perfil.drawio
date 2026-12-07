@@ -1,0 +1,121 @@
+<mxfile host="Electron">
+  <diagram name="Actividad - Gestión de perfil" id="d1">
+    <mxGraphModel dx="1812" dy="1084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1135" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="swimlane;startSize=36;html=1;fontStyle=1;fontSize=14;fontColor=#FFFFFF;fillColor=#1F4E79;strokeColor=#5B7FA6;swimlaneFillColor=#EAF1F9;fontFamily=Times New Roman;" value="Usuario" vertex="1">
+          <mxGeometry height="1035" width="563" x="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="swimlane;startSize=36;html=1;fontStyle=1;fontSize=14;fontColor=#FFFFFF;fillColor=#1F4E79;strokeColor=#5B7FA6;swimlaneFillColor=#F4F4F4;fontFamily=Times New Roman;" value="Sistema SIGAU" vertex="1">
+          <mxGeometry height="1035" width="565" x="585" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="289" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Seleccionar «Perfil»" vertex="1">
+          <mxGeometry height="46" width="180" x="214" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Mostrar datos personales" vertex="1">
+          <mxGeometry height="46" width="220" x="757" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B8860B;fontSize=14;fontFamily=Times New Roman;" value="¿Qué desea hacer?" vertex="1">
+          <mxGeometry height="82" width="210" x="199" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Editar datos personales" vertex="1">
+          <mxGeometry height="46" width="206" x="73" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Ingresar contraseña actual&#xa;y nueva" vertex="1">
+          <mxGeometry height="66" width="228" x="318" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Generar carnet digital con&#xa;código QR" vertex="1">
+          <mxGeometry height="66" width="222" x="756" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Validar formato y políticas&#xa;de seguridad" vertex="1">
+          <mxGeometry height="66" width="222" x="756" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#B8860B;fontSize=14;fontFamily=Times New Roman;" value="¿Datos válidos?" vertex="1">
+          <mxGeometry height="82" width="182" x="776" y="643" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Mostrar errores de&#xa;validación" vertex="1">
+          <mxGeometry height="54" width="170" x="655" y="769" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Guardar cambios y&#xa;registrar auditoría" vertex="1">
+          <mxGeometry height="54" width="172" x="909" y="769" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=14;fontFamily=Times New Roman;" value="Confirmar actualización" vertex="1">
+          <mxGeometry height="46" width="205" x="892.5" y="861" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="289" y="954" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" edge="1" parent="1" source="c4" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" edge="1" parent="1" source="c5" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" edge="1" parent="1" source="c6" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" edge="1" parent="1" source="c7" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#8B5A00;fontStyle=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c8" value="Datos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" source="c7" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#8B5A00;fontStyle=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c9" value="Contraseña">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" source="c7" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#8B5A00;fontStyle=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c10" value="Carnet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" source="c8" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="176" y="513" />
+              <mxPoint x="867" y="513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" source="c9" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="432" y="517" />
+              <mxPoint x="867" y="517" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="c10" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="c11" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" source="c12" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#8B5A00;fontStyle=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c13" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" source="c12" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#8B5A00;fontStyle=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontFamily=Times New Roman;fontSize=14;" target="c14" value="Sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" edge="1" parent="1" source="c13" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;fontFamily=Times New Roman;fontSize=14;" target="c7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="853" />
+              <mxPoint x="575" y="853" />
+              <mxPoint x="575" y="353" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" source="c14" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;fontFamily=Times New Roman;fontSize=14;" target="c15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" edge="1" parent="1" source="c15" style="html=1;endArrow=block;endFill=1;strokeColor=#333333;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;fontFamily=Times New Roman;fontSize=14;" target="c16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="995" y="934" />
+              <mxPoint x="304" y="934" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

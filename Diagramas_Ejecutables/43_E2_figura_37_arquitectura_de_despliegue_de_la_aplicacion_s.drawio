@@ -1,0 +1,139 @@
+<mxfile host="Electron">
+  <diagram name="Despliegue SIGAU" id="Despliegue SIGAU">
+    <mxGraphModel dx="1790" dy="1071" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u_grp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#FFF8E1;strokeColor=#B8860B;fontFamily=Times New Roman;" value="Usuarios" vertex="1">
+          <mxGeometry height="165" width="960" x="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u_est" parent="u_grp" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#FFF0CC;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Estudiantes&lt;br&gt;(navegador / móvil)" vertex="1">
+          <mxGeometry height="80" width="290" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="u_doc" parent="u_grp" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#FFF0CC;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Docentes" vertex="1">
+          <mxGeometry height="60" width="180" x="390" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="u_adm" parent="u_grp" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#FFF0CC;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Administración académica&lt;br&gt;y financiera" vertex="1">
+          <mxGeometry height="80" width="300" x="640" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="net" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fillColor=#9AC7BF;strokeColor=#6666FF;fontFamily=Times New Roman;" value="Internet" vertex="1">
+          <mxGeometry height="90" width="200" x="610" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#F4F7FB;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Infraestructura en la nube (proveedor cloud) — SIGAU" vertex="1">
+          <mxGeometry height="1100" width="1300" x="80" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="borde" parent="cloud" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#EDF0F5;strokeColor=#8090A8;fontFamily=Times New Roman;" value="Borde / red" vertex="1">
+          <mxGeometry height="320" width="340" x="460" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="waf" parent="borde" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#DEEAF6;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="WAF + CDN&lt;br&gt;(TLS 1.2+)" vertex="1">
+          <mxGeometry height="90" width="200" x="70" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lb" parent="borde" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#DEEAF6;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Balanceador de carga" vertex="1">
+          <mxGeometry height="65" width="310" x="15" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="cloud" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#EDF0F5;strokeColor=#8090A8;fontFamily=Times New Roman;" value="Capa de aplicación (subred privada)" vertex="1">
+          <mxGeometry height="160" width="1270" x="15" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="web" parent="app" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#DEEAF6;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Servidor web&lt;br&gt;(contenido estático SPA)" vertex="1">
+          <mxGeometry height="90" width="340" x="15" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="app2" parent="app" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#DEEAF6;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Servidor de aplicación 2&lt;br&gt;API REST (módulos SIGAU)" vertex="1">
+          <mxGeometry height="90" width="385" x="420" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="app1" parent="app" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#DEEAF6;strokeColor=#1F4E79;fontFamily=Times New Roman;" value="Servidor de aplicación 1&lt;br&gt;API REST (módulos SIGAU)" vertex="1">
+          <mxGeometry height="90" width="385" x="870" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="data" parent="cloud" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#EDF4E6;strokeColor=#5B8A2D;fontFamily=Times New Roman;" value="Capa de datos (subred aislada)" vertex="1">
+          <mxGeometry height="435" width="673" x="243" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="obj" parent="data" style="shape=folder;tabWidth=40;tabHeight=14;tabPosition=left;whiteSpace=wrap;html=1;fontSize=13;fillColor=#E2EFDA;strokeColor=#5B8A2D;fontFamily=Times New Roman;" value="Almacenamiento de objetos&lt;br&gt;(comprobantes, materiales)" vertex="1">
+          <mxGeometry height="95" width="375" x="15" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="data" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;whiteSpace=wrap;html=1;fontSize=13;fillColor=#E2EFDA;strokeColor=#5B8A2D;fontFamily=Times New Roman;" value="BD relacional&lt;br&gt;primaria" vertex="1">
+          <mxGeometry height="125" width="205" x="455" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="rep" parent="data" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;whiteSpace=wrap;html=1;fontSize=13;fillColor=#E2EFDA;strokeColor=#5B8A2D;fontFamily=Times New Roman;" value="BD réplica&lt;br&gt;(lectura / respaldo)" vertex="1">
+          <mxGeometry height="125" width="275" x="25" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="bak" parent="data" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=15;whiteSpace=wrap;html=1;fontSize=13;fillColor=#E2EFDA;strokeColor=#5B8A2D;fontFamily=Times New Roman;" value="Copias de seguridad&lt;br&gt;diarias cifradas" vertex="1">
+          <mxGeometry height="125" width="290" x="370" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="mon" parent="cloud" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#FDF3E0;strokeColor=#B8860B;fontFamily=Times New Roman;" value="Monitoreo, registros&lt;br&gt;y alertas" vertex="1">
+          <mxGeometry height="92" width="290" x="966" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="ext" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;arcSize=4;container=1;collapsible=0;recursiveResize=0;fillColor=#EEEEEE;strokeColor=#777777;fontFamily=Times New Roman;" value="Servicios externos" vertex="1">
+          <mxGeometry height="135" width="930" x="1420" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="pay" parent="ext" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#99CCFF;strokeColor=#3333FF;fontFamily=Times New Roman;" value="Pasarela de pago" vertex="1">
+          <mxGeometry height="65" width="260" x="15" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="vid" parent="ext" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#99CCFF;strokeColor=#3333FF;fontFamily=Times New Roman;" value="Videoconferencia" vertex="1">
+          <mxGeometry height="65" width="250" x="335" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="mail" parent="ext" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=25;fillColor=#99CCFF;strokeColor=#3333FF;fontFamily=Times New Roman;" value="Servicio de correo" vertex="1">
+          <mxGeometry height="65" width="265" x="650" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="u_est" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="net" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="u_doc" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="net" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="u_adm" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="net" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="net" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="waf" value="HTTPS (443)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="waf" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="lb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="lb" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="web" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="lb" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="app2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="lb" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="app1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="db" value="SQL / TLS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="app2" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="obj" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="app2" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="obj" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="db" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="rep" value="replicación">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="db" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="bak" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;fontFamily=Times New Roman;" target="mon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="app2" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;fontFamily=Times New Roman;" target="mon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="pay" value="API REST / TLS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="app2" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="pay" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;fontFamily=Times New Roman;" target="vid" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="app1" style="endArrow=classic;html=1;strokeColor=#1F4E79;strokeWidth=1.2;fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Times New Roman;" target="mail" value="SMTP / API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

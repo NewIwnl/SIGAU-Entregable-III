@@ -1,0 +1,61 @@
+<mxfile host="Electron">
+  <diagram name="Colaboración - Pagos" id="colaboracion_pagos">
+    <mxGraphModel dx="1748" dy="1046" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1180" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pas" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E6D0DE;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value="«sistema externo»&lt;br&gt;Pasarela de pago" vertex="1">
+          <mxGeometry height="95" width="285" x="505" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Recibo" vertex="1">
+          <mxGeometry height="85" width="162" x="156" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="ctl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":ControladorFinanciero" vertex="1">
+          <mxGeometry height="85" width="355" x="487" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":InterfazPagos" vertex="1">
+          <mxGeometry height="85" width="243" x="1002" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FFF2CC;strokeColor=#B8860B;strokeWidth=1.5;fontFamily=Times New Roman;" value="«actor»&lt;br&gt;Estudiante" vertex="1">
+          <mxGeometry height="95" width="190" x="1453" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="ord" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":OrdenPago" vertex="1">
+          <mxGeometry height="85" width="215" x="222" y="848" as="geometry" />
+        </mxCell>
+        <mxCell id="not" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Notificaciones" vertex="1">
+          <mxGeometry height="85" width="248" x="689" y="967" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="pas" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="7: cobrar(monto) ↑&lt;br&gt;8: aprobación ↓">
+          <mxGeometry relative="1" x="-0.0453" y="-126" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="rec" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="10: emitirRecibo() ↖">
+          <mxGeometry relative="1" x="-0.0418" y="8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ui" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="2: consultarEstadoCuenta() ←&lt;br&gt;4: mostrarSaldo() →&lt;br&gt;6: procesarPago() ←&lt;br&gt;12: mostrarConfirmacion() →">
+          <mxGeometry relative="1" x="1" y="-89" as="geometry">
+            <mxPoint x="-16" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="actor" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ui" value="1: abrirPagos() ←&lt;br&gt;5: pagar(método) ←">
+          <mxGeometry relative="1" x="0.1066" y="-44" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ord" value="3: obtenerOrdenesPendientes() ↙&lt;br&gt;9: actualizarOrden() ↙">
+          <mxGeometry relative="1" x="0.7465" y="-136" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="not" value="11: enviarRecibo() ↓">
+          <mxGeometry relative="1" x="-0.22" y="-132" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

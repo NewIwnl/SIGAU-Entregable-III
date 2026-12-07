@@ -1,0 +1,45 @@
+<mxfile host="Electron">
+  <diagram name="Colaboración - Login" id="colaboracion_login">
+    <mxGraphModel dx="1812" dy="1084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="actor" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FFF2CC;strokeColor=#B8860B;strokeWidth=1.5;fontFamily=Times New Roman;" value="«actor»&lt;br&gt;Usuario" vertex="1">
+          <mxGeometry height="95" width="155" x="940" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":InterfazLogin" vertex="1">
+          <mxGeometry height="85" width="234" x="659" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="ctl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#DEEAF6;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;" value=":ControladorAuth" vertex="1">
+          <mxGeometry height="85" width="277" x="395" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="aud" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Auditoria" vertex="1">
+          <mxGeometry height="85" width="185" x="50" y="569" as="geometry" />
+        </mxCell>
+        <mxCell id="usu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#E2EFDA;strokeColor=#5B8A2D;strokeWidth=1.5;fontFamily=Times New Roman;" value=":Usuario" vertex="1">
+          <mxGeometry height="85" width="170" x="603" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ui" value="1: ingresarCredenciales() ↙&lt;br&gt;7: mostrarMenuPrincipal() ↗">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-134" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="ui" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="ctl" value="2: autenticar(correo, clave) ↙&lt;br&gt;6: sesión y rol ↗">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-146" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="aud" value="5: registrarAcceso() ←">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="ctl" style="endArrow=none;html=1;strokeColor=#1F4E79;strokeWidth=2.5;fontSize=15;fontColor=#111111;align=left;verticalAlign=middle;labelBackgroundColor=none;fontFamily=Times New Roman;" target="usu" value="3: buscarPorCorreo() ↘&lt;br&gt;4: validarHash() ↖">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-116" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
