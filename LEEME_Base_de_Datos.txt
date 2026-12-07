@@ -1,0 +1,94 @@
+=====================================================================
+ SIGAU - COMO CORRER LA BASE DE DATOS EN XAMPP
+=====================================================================
+
+Repositorio del proyecto en GitHub:
+   https://github.com/NewIwnl/SIGAU-Entregable-III
+
+Profesor, en la carpeta "Base_de_Datos" van los dos scripts de la base
+de datos de mi proyecto SIGAU:
+
+   01_estructura.sql        crea la base "sigau" (21 tablas y 1 vista)
+   02_datos_iniciales.sql   carga los datos de prueba
+
+Para correrlos en XAMPP hice estos pasos, en este orden:
+
+PASO 1. Abrir XAMPP
+   Abro el Panel de Control de XAMPP y le doy "Start" a los modulos
+   Apache y MySQL. Deben quedar en verde.
+   (Si MySQL no inicia, casi siempre es porque otro programa esta usando
+   el puerto 3306; hay que cerrar ese otro MySQL y volver a darle Start.)
+
+PASO 2. Abrir phpMyAdmin
+   En el navegador entro a:  http://localhost/phpmyadmin
+
+PASO 3. Importar la estructura
+   - Arriba pulso la pestana "Importar".
+   - En "Seleccionar archivo" busco Base_de_Datos/01_estructura.sql
+   - Bajo hasta el final y pulso "Importar" (o "Continuar").
+   No hay que crear la base antes: el mismo script crea la base "sigau".
+   OJO: este script borra la base "sigau" si ya existia y la crea de nuevo.
+
+PASO 4. Importar los datos
+   - Otra vez en la pestana "Importar".
+   - Selecciono Base_de_Datos/02_datos_iniciales.sql y pulso "Importar".
+   Siempre se importa primero el 01 y despues el 02; si se hace al reves
+   da error porque todavia no existen las tablas.
+
+PASO 5. Verificar
+   En el panel izquierdo de phpMyAdmin debe aparecer la base "sigau" con
+   sus 21 tablas y la vista v_nota_final. Con eso la base de datos queda
+   lista.
+
+PASO 6. Probar la pagina web
+   La carpeta del sistema se llama "sigau" y va dentro de
+   C:\xampp\htdocs\  (queda C:\xampp\htdocs\sigau\). Con Apache y MySQL
+   encendidos, abro:
+
+        http://localhost/sigau/login.php
+
+   La conexion esta en includes/config.php (usuario root, sin contrasena,
+   base "sigau"), que es la configuracion normal de XAMPP.
+
+   Nota: si una cuenta falla 5 veces seguidas con la clave mal, el sistema
+   la bloquea; la desbloquea el administrador academico desde
+   "Usuarios y roles".
+
+
+=====================================================================
+ CUENTAS CREADAS PARA PROBAR EL SISTEMA
+=====================================================================
+
++----------------------------+----------------------------------+------------------+
+| ROL                        | CORREO                           | CONTRASENA       |
++----------------------------+----------------------------------+------------------+
+| Estudiante                 | Anthony.chanis@sigau.edu.pa      | Anthony2026      |
+| Estudiante                 | c.mendoza@sigau.edu.pa           | Carlos2026       |
+| Estudiante                 | m.hernandez@sigau.edu.pa         | Martin2026       |
++----------------------------+----------------------------------+------------------+
+| Estudiante                 | a.castillo@sigau.edu.pa          | Estudiante#2026  |
+| Estudiante                 | b.diaz@sigau.edu.pa              | Estudiante#2026  |
+| Estudiante                 | c.espino@sigau.edu.pa            | Estudiante#2026  |
+| Estudiante                 | d.flores@sigau.edu.pa            | Estudiante#2026  |
+| Estudiante                 | e.gomez@sigau.edu.pa             | Estudiante#2026  |
+| Estudiante                 | s.ramos@sigau.edu.pa             | Estudiante#2026  |
+| Estudiante                 | j.ortega@sigau.edu.pa            | Estudiante#2026  |
+| Estudiante                 | v.nunez@sigau.edu.pa             | Estudiante#2026  |
+| Estudiante                 | a.cedeno@sigau.edu.pa            | Estudiante#2026  |
++----------------------------+----------------------------------+------------------+
+| Docente                    | c.rivas@sigau.edu.pa             | Docente#2026     |
+| Docente                    | a.torres@sigau.edu.pa            | Docente#2026     |
+| Docente                    | r.mena@sigau.edu.pa              | Docente#2026     |
+| Docente                    | l.herrera@sigau.edu.pa           | Docente#2026     |
+| Docente                    | m.quintero@sigau.edu.pa          | Docente#2026     |
+| Docente                    | j.samaniego@sigau.edu.pa         | Docente#2026     |
++----------------------------+----------------------------------+------------------+
+| Administrador academico    | l.perez@sigau.edu.pa             | Academico#2026   |
++----------------------------+----------------------------------+------------------+
+| Administrador financiero   | d.vega@sigau.edu.pa              | *Finanzas2026*   |
++----------------------------+----------------------------------+------------------+
+
+Cada estudiante nuevo tambien puede crear su propia cuenta desde la
+pestana "Crear usuario" de la pagina de inicio de sesion.
+
+Gracias por revisar mi proyecto.
