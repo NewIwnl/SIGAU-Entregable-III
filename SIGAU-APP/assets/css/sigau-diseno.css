@@ -1,0 +1,100 @@
+/* Estilos complementarios de diseño para SIGAU (XAMPP: C:\xampp\htdocs\sigau\assets\css\sigau-diseno.css) */
+:root {
+  --sigau-azul-900: #0b2545;
+  --sigau-azul-700: #134074;
+  --sigau-azul-500: #1d65b8;
+  --sigau-superficie: #ffffff;
+  --sigau-fondo: #f4f7fb;
+  --sigau-borde: #dce5f2;
+  --sigau-texto: #102a43;
+  --sigau-texto-suave: #486581;
+  --sigau-radio: 14px;
+  --sigau-sombra: 0 10px 28px rgba(11, 37, 69, 0.08);
+}
+
+body {
+  background-color: var(--sigau-fondo);
+  color: var(--sigau-texto);
+}
+
+/* Panel azul del login con imagen de fondo y degradado de contraste */
+.login-panel-azul {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 460px;
+  padding: 2rem;
+  color: #ffffff;
+  background:
+    linear-gradient(155deg, rgba(11, 37, 69, 0.88) 0%, rgba(19, 64, 116, 0.78) 55%, rgba(29, 101, 184, 0.72) 100%),
+    radial-gradient(circle at 85% 20%, rgba(125, 211, 252, 0.25), transparent 45%);
+  border-radius: var(--sigau-radio);
+}
+
+.login-panel-azul.con-imagen {
+  background-image:
+    linear-gradient(160deg, rgba(10, 31, 58, 0.84) 0%, rgba(19, 64, 116, 0.72) 55%, rgba(11, 37, 69, 0.88) 100%),
+    var(--login-bg-url);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-panel-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 420px;
+}
+
+.login-badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+/* Mejoras visuales por sección / tarjetas / tablas */
+.card {
+  background: var(--sigau-superficie);
+  border: 1px solid var(--sigau-borde);
+  border-radius: var(--sigau-radio);
+  box-shadow: var(--sigau-sombra);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.card:hover {
+  box-shadow: 0 14px 32px rgba(11, 37, 69, 0.11);
+}
+
+.kpi {
+  border-radius: var(--sigau-radio);
+  border: 1px solid var(--sigau-borde);
+  background: linear-gradient(180deg, #ffffff 0%, #f9fbfe 100%);
+}
+
+.tabla table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.tabla th {
+  background-color: #eef3fa;
+  color: var(--sigau-azul-900);
+  font-weight: 600;
+}
+
+.tabla tr:hover td {
+  background-color: #f7faff;
+}
+
+/* Acento visual sutil por módulo según ruta */
+body[data-seccion="estudiante"] .card h2 { border-left: 4px solid #1d65b8; padding-left: 0.65rem; }
+body[data-seccion="docente"] .card h2    { border-left: 4px solid #0f766e; padding-left: 0.65rem; }
+body[data-seccion="academico"] .card h2  { border-left: 4px solid #4338ca; padding-left: 0.65rem; }
+body[data-seccion="financiero"] .card h2 { border-left: 4px solid #1e40af; padding-left: 0.65rem; }

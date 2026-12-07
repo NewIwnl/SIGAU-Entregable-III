@@ -1,0 +1,71 @@
+SIGAU - Sistema de Gestión Académica-Administrativa (versión web con PHP + MySQL en XAMPP)
+==========================================================================================
+
+REQUISITOS
+  - XAMPP (Apache + MySQL/MariaDB + PHP 7.4 o superior). No se necesita Python ni otro lenguaje.
+
+INSTALACIÓN (5 pasos)
+  1. Copie la carpeta "sigau" completa dentro de  C:\xampp\htdocs\   (queda C:\xampp\htdocs\sigau\...)
+  2. Abra el Panel de XAMPP e inicie los módulos  Apache  y  MySQL  (botón Start de cada uno).
+  3. En el navegador abra:  http://localhost/sigau/instalar.php
+     Marque la casilla y pulse "Instalar base de datos". Crea la base "sigau" y carga los datos de prueba.
+     (Alternativa manual: en http://localhost/phpmyadmin > Importar > sql/01_estructura.sql y luego sql/02_datos_iniciales.sql)
+  4. Abra  http://localhost/sigau/  e inicie sesión con una de las cuentas de abajo.
+  5. Cuando termine, borre instalar.php (solo funciona desde localhost, pero es buena práctica).
+
+CREDENCIALES DE PRUEBA  (se pueden cambiar en "Mi perfil"; un estudiante nuevo puede crear su cuenta en "Crear cuenta")
+  Rol                        Correo                          Contraseña
+  Administrador académico    l.perez@sigau.edu.pa            Academico#2026
+  Administrador financiero   d.vega@sigau.edu.pa             Financiero#2026
+  Docentes (clave Docente#2026):
+     c.rivas@ (Carlos Rivas)  a.torres@ (Ana Torres)  r.mena@ (Rosa Mena)  l.herrera@ (Luis Herrera)
+     m.quintero@ (Marta Quintero)  j.samaniego@ (Jorge Samaniego)            [todos @sigau.edu.pa]
+  Estudiantes (clave Estudiante#2026):
+     Anthony.chanis@  a.castillo@  b.diaz@  c.espino@  d.flores@  e.gomez@
+     c.mendoza@ (Carlos Mendoza)  m.hernandez@ (Martín Hernández)  s.ramos@  j.ortega@  v.nunez@  a.cedeno@   [todos @sigau.edu.pa]
+
+REGISTRO DE ESTUDIANTES NUEVOS
+  En el login: "Crear cuenta". El sistema genera el correo institucional (inicial.apellido@sigau.edu.pa), crea el
+  estudiante con su código y entra al flujo normal: registrarse -> iniciar sesión -> matricular (RF-01, CDU-01).
+  Solo se pueden crear cuentas de Estudiante así; docentes y administradores los crea el administrador académico.
+
+AÑO DE CONSULTA (estudiantes y docentes)
+  Al entrar, el sistema pregunta qué año se desea consultar; luego puede cambiarse con el selector "Año a consultar"
+  que aparece arriba en cada sección (panel, matrícula, notas, pagos, certificados, calificaciones, asistencia, horario).
+
+ESTADO DE LOS DATOS DE PRUEBA
+  - El año 2026 está cerrado y todas las inscripciones de 2026 tienen sus 3 evaluaciones (Parcial 1, Parcial 2 y Final).
+  - 2027-I está abierto para matrícula, con 12 grupos ofertados; los estudiantes pueden matricularse y luego los
+    docentes registran sus calificaciones (solo se editan notas de períodos abiertos).
+
+SEGURIDAD IMPLEMENTADA
+  - Ya no existe acceso de demostración: sin correo y contraseña válidos no se entra.
+  - Contraseñas guardadas cifradas (nunca en texto claro); se actualizan a bcrypt en el primer ingreso.
+  - Bloqueo de la cuenta tras 5 intentos fallidos (lo desbloquea el administrador académico en "Usuarios y roles").
+  - Cada rol solo ve sus propias pantallas; protección CSRF en todos los formularios; auditoría de operaciones.
+
+QUÉ HACE CADA ROL (todo se guarda en MySQL)
+  Estudiante: panel, perfil y cambio de clave, matrícula real (valida prerrequisitos, cupo y choque de horario; descuenta el
+              cupo y genera/actualiza la orden de pago en una transacción), comprobante imprimible, notas y avance,
+              pagos (pasarela simulada) y recibos, solicitud de certificados.
+  Docente:    sus grupos, registro de calificaciones (0-100, notifica al estudiante), asistencia, anuncios, horario.
+  Académico:  períodos y oferta (grupos, docentes, cupos, horarios, detección de conflictos), usuarios y roles
+              (crear, cambiar rol, bloquear/activar, restablecer clave), emisión de certificados, reportes.
+  Financiero: órdenes de pago, conciliación (emite recibos, detecta inconsistencias), reportes de recaudación y cartera.
+  Público:    http://localhost/sigau/verificar.php valida el código de un certificado emitido.
+
+CAMBIAR LA CONEXIÓN
+  includes/config.php (por defecto: usuario root sin contraseña, base "sigau").
+
+NOTAS
+  - La carpeta sql/ reemplaza a la anterior: es el mismo modelo de 21 tablas, adaptado a MariaDB (XAMPP) y con 1 vista
+    (v_nota_final) y dos restricciones únicas nuevas (nota por evaluación y asistencia por sesión).
+  - Los reportes se descargan en Excel (.xlsx, con fechas y montos con formato), en CSV o se imprimen/guardan como PDF.
+  - Cada campo de "Mi perfil" se guarda al instante en la base de datos (todos los roles).
+  - El pago es una simulación: no se realizan cobros reales.
+
+
+Actualizacion visual Figma (P-01 a P-10):
+- Hoja de estilos: assets/css/sigau-figma-ui.css
+- Imagenes: assets/img/login_campus.jpg y assets/img/carnet-qr.png
+- Vistas actualizadas: includes/init.php, login.php, perfil.php, estudiante/certificados.php y estudiante/notas.php.
