@@ -52,7 +52,7 @@ PASO 6. Probar la pagina web
 
    Nota: si una cuenta falla 5 veces seguidas con la clave mal, el sistema
    la bloquea; la desbloquea el administrador academico desde
-   "Usuarios y roles".
+   "Usuarios y roles". //
 
 
 =====================================================================
